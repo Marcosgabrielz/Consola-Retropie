@@ -6,7 +6,7 @@ Consola portátil de juegos retro basada en una Raspberry Pi 3 Model B y RetroPi
 
 ## Vista general
 
-<img width="691" height="593" alt="Captura de pantalla 2026-05-12 163208-Photoroom" src="https://github.com/user-attachments/assets/2c69e7c6-dbd0-4e10-8925-be3de8ed98dc" />
+<img width="225" height="204.7" alt="consolaparagit" src="https://github.com/user-attachments/assets/30fcf678-9b31-44d3-a481-d314f6566f56" />
 
 ## Características
 
